@@ -3,4 +3,6 @@ pydantic>=2.7.1
 openpyxl>=3.1.4
 jinja2>=3.1.4
 python-dotenv>=1.0.1
-rich>=13.7.1          # pretty terminal output
+rich>=13.7.1
+streamlit>=1.35.0
+email-validator>=2.1.0
